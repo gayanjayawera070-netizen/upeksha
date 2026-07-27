@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Questionnaire</title>
+        
+    </head>
+
+    <body>
+    <table border="1" style="background-image: url('bg_image.png');">
+    <tr>
+    <td>
+
+        <h1 style="text-align:center;" ><u>Questionnaire</u></h1><br>
+        <h3 style="margin-left:10px;">Please fill out this questionnaire:</h3>
+
+        <form>
+            <fieldset style="width:300px;">
+            <legend><b>Personal Data:</b></legend>
+            <table>
+
+                <tr>
+                    <td> Frist name :</td>
+                    <td><input type="text" name="name" ></td>
+                </tr>            
+
+                <tr>
+                    <td> City :</td>
+                    <td><input type="text" city="matara" value="Matara" readonly ></td>
+                </tr>
+
+                <tr>
+                    <td> Password :</td>
+                    <td><input type="password" name="password"></td>
+                </tr>
+
+                <tr>
+                    <td> Address :</td>
+                    <td><textarea address="address" rows="4" cols="20" ></textarea></td>
+                </tr>
+
+                <tr>
+                    <td> Birthdy :</td>
+                    <td><input type="date" name="date"></td>
+                </tr>
+
+                <tr>
+                    <td> Gender :</td>
+                    <td><input type="radio" name="Gender" value="Male">Male
+                        <input type="radio" name="Gender" value="Female">Female
+                    </td>    
+                </tr>
+            </table>
+            </fieldset>
+        </form>
+
+        <form>
+            <fieldset style="width:300px;">
+            <legend><b>School Data:</b></legend>
+            <table
+
+                <tr>
+                    <td>A-Level Student</td>
+                    <td><input type="checkbox" name="O-Level" value="yes"></td>
+                </tr>
+
+                <tr>
+                    <td>O-Level Student</td>
+                    <td><input type="checkbox" name="A-Level" value="yes"></td>
+                </tr>
+
+                <tr>
+                    <td>School of study :</td>
+                    <td><select name="dropdown">
+                        <option value="Rahula college">Rahula college</option>
+                        <option value="Sujatha v" selected>Sujatha v</option>
+                        <option value="Rolay college">Rolay college</option>
+                        </select>
+                    </td>
+                </tr>
+            
+            </table>
+            </fieldset>
+
+            <table>    
+                <tr>
+                    <td width="120"></td>
+                    <td><input type="submit" value="Submit">
+                        <input type="reset" value="Submit">
+                    </td>
+                </tr>
+            </table>
+            
+        </form>
+                  
+    </td>
+    </tr>
+    </table>
+    </body>
+</html>
